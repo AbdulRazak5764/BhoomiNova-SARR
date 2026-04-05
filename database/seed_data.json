@@ -1,0 +1,42 @@
+{
+  "users": [
+    {
+      "name": "Ramu Farmer",
+      "phone": "+91 9876543210",
+      "email": "farmer@bhoominova.com",
+      "password": "password123",
+      "role": "FARMER",
+      "location": "Punjab"
+    },
+    {
+      "name": "Suresh Landowner",
+      "phone": "+91 1234567890",
+      "email": "owner@bhoominova.com",
+      "password": "password123",
+      "role": "LANDOWNER",
+      "location": "Punjab"
+    }
+  ],
+  "lands": [
+    {
+      "owner_id": 2,
+      "size": 5.5,
+      "location": "Amritsar, Punjab",
+      "previous_crop": "Wheat",
+      "season": "Kharif",
+      "price": 50000,
+      "fertility_score": 85,
+      "status": "AVAILABLE"
+    },
+    {
+      "owner_id": 2,
+      "size": 12.0,
+      "location": "Ludhiana, Punjab",
+      "previous_crop": "Rice",
+      "season": "Rabi",
+      "price": 120000,
+      "fertility_score": 60,
+      "status": "AVAILABLE"
+    }
+  ]
+}
